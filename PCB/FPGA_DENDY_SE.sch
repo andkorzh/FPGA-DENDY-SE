@@ -30164,16 +30164,12 @@ http://www.fairchildsemi.com/ds/LM/LM7805.pdf</description>
 <part name="C3" library="rcl_my" deviceset="C-EU" device="C0805" package3d_urn="urn:adsk.eagle:package:23617/2" value="0.1uF"/>
 <part name="GND1" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="GND" device=""/>
 <part name="C29" library="rcl_my" deviceset="C-EU" device="C0603" package3d_urn="urn:adsk.eagle:package:23616/2" value="1uF"/>
-<part name="GND39" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="GND" device=""/>
 <part name="R21" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="820"/>
-<part name="R22" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="2k"/>
 <part name="C42" library="rcl_my" deviceset="C-EU" device="C0805" package3d_urn="urn:adsk.eagle:package:23617/2" value="0.01uF"/>
 <part name="GND48" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="GND" device=""/>
 <part name="R26" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="2k2"/>
 <part name="GND76" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="GND" device=""/>
-<part name="GND49" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="GND" device=""/>
 <part name="R19" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="820"/>
-<part name="R20" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="2k"/>
 <part name="C41" library="rcl_my" deviceset="C-EU" device="C0805" package3d_urn="urn:adsk.eagle:package:23617/2" value="0.01uF"/>
 <part name="GND50" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="GND" device=""/>
 <part name="RN1" library="resistor-dil" library_urn="urn:adsk.eagle:library:342" deviceset="4R-N" device="0603-ARC" package3d_urn="urn:adsk.eagle:package:24926/1" value="22"/>
@@ -30940,16 +30936,9 @@ http://www.fairchildsemi.com/ds/LM/LM7805.pdf</description>
 <attribute name="NAME" x="-117.094" y="-51.181" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="-117.094" y="-53.721" size="1.778" layer="96" rot="R180"/>
 </instance>
-<instance part="GND39" gate="1" x="78.74" y="-124.46" smashed="yes" rot="R90">
-<attribute name="VALUE" x="81.28" y="-127" size="1.778" layer="96" rot="R90"/>
-</instance>
 <instance part="R21" gate="G$1" x="55.88" y="-124.46" smashed="yes">
 <attribute name="NAME" x="55.452" y="-126.1374" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="62.572" y="-126.132" size="1.778" layer="96" rot="R180"/>
-</instance>
-<instance part="R22" gate="G$1" x="71.12" y="-124.46" smashed="yes">
-<attribute name="NAME" x="70.692" y="-126.3914" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="77.558" y="-126.386" size="1.778" layer="96" rot="R180"/>
 </instance>
 <instance part="C42" gate="G$1" x="53.34" y="-134.62" smashed="yes" rot="R90">
 <attribute name="NAME" x="52.989" y="-137.718" size="1.778" layer="95" rot="R180"/>
@@ -30961,16 +30950,9 @@ http://www.fairchildsemi.com/ds/LM/LM7805.pdf</description>
 <attribute name="VALUE" x="115.912" y="-111.146" size="1.778" layer="96" rot="R180"/>
 </instance>
 <instance part="GND76" gate="1" x="119.38" y="-109.22" smashed="yes" rot="MR270"/>
-<instance part="GND49" gate="1" x="78.74" y="-81.28" smashed="yes" rot="R90">
-<attribute name="VALUE" x="81.28" y="-83.82" size="1.778" layer="96" rot="R90"/>
-</instance>
 <instance part="R19" gate="G$1" x="55.88" y="-81.28" smashed="yes">
 <attribute name="NAME" x="55.452" y="-82.9574" size="1.778" layer="95" rot="R180"/>
 <attribute name="VALUE" x="62.572" y="-82.952" size="1.778" layer="96" rot="R180"/>
-</instance>
-<instance part="R20" gate="G$1" x="71.12" y="-81.28" smashed="yes">
-<attribute name="NAME" x="70.692" y="-83.2114" size="1.778" layer="95" rot="R180"/>
-<attribute name="VALUE" x="77.558" y="-83.206" size="1.778" layer="96" rot="R180"/>
 </instance>
 <instance part="C41" gate="G$1" x="53.34" y="-91.44" smashed="yes" rot="R90">
 <attribute name="NAME" x="52.989" y="-94.538" size="1.778" layer="95" rot="R180"/>
@@ -31721,10 +31703,6 @@ http://www.fairchildsemi.com/ds/LM/LM7805.pdf</description>
 <pinref part="J3" gate="A" pin="2"/>
 </segment>
 <segment>
-<pinref part="R22" gate="G$1" pin="2"/>
-<pinref part="GND39" gate="1" pin="GND"/>
-</segment>
-<segment>
 <pinref part="C42" gate="G$1" pin="1"/>
 <pinref part="GND48" gate="1" pin="GND"/>
 </segment>
@@ -31732,10 +31710,6 @@ http://www.fairchildsemi.com/ds/LM/LM7805.pdf</description>
 <pinref part="R26" gate="G$1" pin="2"/>
 <pinref part="GND76" gate="1" pin="GND"/>
 <wire x1="116.84" y1="-109.22" x2="114.3" y2="-109.22" width="0.1524" layer="91"/>
-</segment>
-<segment>
-<pinref part="R20" gate="G$1" pin="2"/>
-<pinref part="GND49" gate="1" pin="GND"/>
 </segment>
 <segment>
 <pinref part="C41" gate="G$1" pin="1"/>
@@ -33420,9 +33394,6 @@ http://www.fairchildsemi.com/ds/LM/LM7805.pdf</description>
 <segment>
 <pinref part="R19" gate="G$1" pin="2"/>
 <wire x1="60.96" y1="-81.28" x2="63.5" y2="-81.28" width="0.1524" layer="91"/>
-<pinref part="R20" gate="G$1" pin="1"/>
-<wire x1="66.04" y1="-81.28" x2="63.5" y2="-81.28" width="0.1524" layer="91"/>
-<junction x="63.5" y="-81.28"/>
 <wire x1="63.5" y1="-81.28" x2="63.5" y2="-91.44" width="0.1524" layer="91"/>
 <wire x1="63.5" y1="-91.44" x2="78.74" y2="-91.44" width="0.1524" layer="91"/>
 <pinref part="C41" gate="G$1" pin="2"/>
@@ -33906,9 +33877,6 @@ http://www.fairchildsemi.com/ds/LM/LM7805.pdf</description>
 <segment>
 <pinref part="R21" gate="G$1" pin="2"/>
 <wire x1="60.96" y1="-124.46" x2="63.5" y2="-124.46" width="0.1524" layer="91"/>
-<pinref part="R22" gate="G$1" pin="1"/>
-<wire x1="66.04" y1="-124.46" x2="63.5" y2="-124.46" width="0.1524" layer="91"/>
-<junction x="63.5" y="-124.46"/>
 <wire x1="63.5" y1="-124.46" x2="63.5" y2="-134.62" width="0.1524" layer="91"/>
 <wire x1="63.5" y1="-134.62" x2="78.74" y2="-134.62" width="0.1524" layer="91"/>
 <pinref part="C42" gate="G$1" pin="2"/>
