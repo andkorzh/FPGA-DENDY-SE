@@ -30123,8 +30123,8 @@ http://www.fairchildsemi.com/ds/LM/LM7805.pdf</description>
 <part name="R40" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="1k"/>
 <part name="R36" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="1k"/>
 <part name="R41" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="1k"/>
-<part name="R37" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="10k"/>
-<part name="R42" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="10k"/>
+<part name="R37" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="4k7"/>
+<part name="R42" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="4k7"/>
 <part name="R35" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="10"/>
 <part name="R38" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="10"/>
 <part name="GND68" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="GND" device=""/>
@@ -30134,12 +30134,12 @@ http://www.fairchildsemi.com/ds/LM/LM7805.pdf</description>
 <part name="LED2" library="led" library_urn="urn:adsk.eagle:library:259" deviceset="LED" device="SML1206" package3d_urn="urn:adsk.eagle:package:15829/1" value="GNL-1206YC"/>
 <part name="R4" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="1k2"/>
 <part name="GND26" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="GND" device=""/>
-<part name="R25" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="2k"/>
-<part name="R24" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="2k"/>
-<part name="R23" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="4k7"/>
-<part name="R27" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="2k"/>
+<part name="R25" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="2k2"/>
+<part name="R24" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="1k"/>
+<part name="R23" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="2k"/>
+<part name="R27" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="2k2"/>
 <part name="R28" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="2k"/>
-<part name="R29" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="4k7"/>
+<part name="R29" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="1k5"/>
 <part name="GND32" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="GND" device=""/>
 <part name="U5" library="SN74LVC2G34DBVR" deviceset="SN74LVC2G34DBVR" device=""/>
 <part name="GND33" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="GND" device=""/>
@@ -30265,7 +30265,7 @@ http://www.fairchildsemi.com/ds/LM/LM7805.pdf</description>
 <part name="GND81" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="GND" device=""/>
 <part name="VCC15" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="VCCIO" device=""/>
 <part name="R2" library="rcl" library_urn="urn:adsk.eagle:library:334" deviceset="R-EU_" device="R0805" package3d_urn="urn:adsk.eagle:package:23553/2" value="10"/>
-<part name="C54" library="rcl_my" deviceset="CPOL-EU" device="153CLV-0505" package3d_urn="urn:adsk.eagle:package:23402/2" value="10uF"/>
+<part name="C54" library="rcl_my" deviceset="CPOL-EU" device="153CLV-0505" package3d_urn="urn:adsk.eagle:package:23402/2" value="47uF"/>
 <part name="VR1" library="linear" deviceset="78*" device="Z" package3d_urn="urn:adsk.eagle:package:16416/2" technology="L05"/>
 <part name="C38" library="rcl_my" deviceset="C-EU" device="C0603" package3d_urn="urn:adsk.eagle:package:23616/2" value="0.1uF"/>
 <part name="GND82" library="supply1" library_urn="urn:adsk.eagle:library:371" deviceset="GND" device=""/>
@@ -31287,8 +31287,8 @@ http://www.fairchildsemi.com/ds/LM/LM7805.pdf</description>
 <attribute name="VALUE" x="151.638" y="-104.648" size="1.778" layer="96"/>
 <attribute name="NAME" x="142.24" y="-104.648" size="1.778" layer="95"/>
 </instance>
-<instance part="P+11" gate="VCC" x="129.54" y="-109.22" smashed="yes" rot="R90">
-<attribute name="VALUE" x="123.698" y="-109.982" size="1.778" layer="96"/>
+<instance part="P+11" gate="VCC" x="132.08" y="-109.22" smashed="yes" rot="R90">
+<attribute name="VALUE" x="126.238" y="-109.982" size="1.778" layer="96"/>
 </instance>
 <instance part="GND63" gate="1" x="139.7" y="-101.6" smashed="yes" rot="R270">
 <attribute name="VALUE" x="137.16" y="-99.06" size="1.778" layer="96" rot="R270"/>
@@ -33677,14 +33677,14 @@ http://www.fairchildsemi.com/ds/LM/LM7805.pdf</description>
 </net>
 <net name="SNDO" class="0">
 <segment>
-<wire x1="-27.94" y1="43.18" x2="-27.94" y2="60.96" width="0.1524" layer="91"/>
-<label x="-27.94" y="46.736" size="1.778" layer="95" rot="R90"/>
-<pinref part="U1" gate="G$1" pin="IO60"/>
-</segment>
-<segment>
 <wire x1="50.8" y1="-124.46" x2="38.1" y2="-124.46" width="0.1524" layer="91"/>
 <label x="38.1" y="-124.46" size="1.778" layer="95"/>
 <pinref part="R21" gate="G$1" pin="1"/>
+</segment>
+<segment>
+<wire x1="-30.48" y1="43.18" x2="-30.48" y2="60.96" width="0.1524" layer="91"/>
+<label x="-30.48" y="46.736" size="1.778" layer="95" rot="R90"/>
+<pinref part="U1" gate="G$1" pin="IO61"/>
 </segment>
 </net>
 <net name="D7_FPGA" class="0">
@@ -33882,14 +33882,14 @@ http://www.fairchildsemi.com/ds/LM/LM7805.pdf</description>
 </net>
 <net name="DMC_PWM" class="0">
 <segment>
-<wire x1="-30.48" y1="43.18" x2="-30.48" y2="60.96" width="0.1524" layer="91"/>
-<label x="-30.48" y="46.736" size="1.778" layer="95" rot="R90"/>
-<pinref part="U1" gate="G$1" pin="IO61"/>
-</segment>
-<segment>
 <wire x1="50.8" y1="-81.28" x2="38.1" y2="-81.28" width="0.1524" layer="91"/>
 <label x="38.1" y="-81.28" size="1.778" layer="95"/>
 <pinref part="R19" gate="G$1" pin="1"/>
+</segment>
+<segment>
+<wire x1="-27.94" y1="43.18" x2="-27.94" y2="60.96" width="0.1524" layer="91"/>
+<label x="-27.94" y="46.736" size="1.778" layer="95" rot="R90"/>
+<pinref part="U1" gate="G$1" pin="IO60"/>
 </segment>
 </net>
 <net name="SND" class="0">
@@ -34188,14 +34188,14 @@ http://www.fairchildsemi.com/ds/LM/LM7805.pdf</description>
 </segment>
 <segment>
 <pinref part="RN12" gate="B" pin="2"/>
-<wire x1="142.24" y1="-111.76" x2="134.62" y2="-111.76" width="0.1524" layer="91"/>
-<wire x1="134.62" y1="-111.76" x2="134.62" y2="-109.22" width="0.1524" layer="91"/>
+<wire x1="142.24" y1="-111.76" x2="137.16" y2="-111.76" width="0.1524" layer="91"/>
+<wire x1="137.16" y1="-111.76" x2="137.16" y2="-109.22" width="0.1524" layer="91"/>
 <pinref part="RN12" gate="C" pin="2"/>
-<wire x1="134.62" y1="-109.22" x2="134.62" y2="-106.68" width="0.1524" layer="91"/>
-<wire x1="142.24" y1="-106.68" x2="134.62" y2="-106.68" width="0.1524" layer="91"/>
+<wire x1="137.16" y1="-109.22" x2="137.16" y2="-106.68" width="0.1524" layer="91"/>
+<wire x1="142.24" y1="-106.68" x2="137.16" y2="-106.68" width="0.1524" layer="91"/>
 <pinref part="P+11" gate="VCC" pin="VCC"/>
-<wire x1="132.08" y1="-109.22" x2="134.62" y2="-109.22" width="0.1524" layer="91"/>
-<junction x="134.62" y="-109.22"/>
+<wire x1="134.62" y1="-109.22" x2="137.16" y2="-109.22" width="0.1524" layer="91"/>
+<junction x="137.16" y="-109.22"/>
 </segment>
 </net>
 <net name="N$15" class="0">
